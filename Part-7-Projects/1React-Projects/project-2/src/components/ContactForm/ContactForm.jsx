@@ -4,6 +4,7 @@ import { MdMessage } from "react-icons/md";
 import { FaPhoneAlt } from "react-icons/fa";
 import { HiMail } from "react-icons/hi";
 import { useState } from "react";
+
 const ContactForm = () => {
   const [name, setName] = useState("Anshu");
   const [email, setEmail] = useState("support@dosomecoding.com");
@@ -14,9 +15,9 @@ const ContactForm = () => {
 
     setName(event.target[0].value);
     setEmail(event.target[1].value);
-    setText(event.target[2].value);
+    setText(event.target[2].value);  
   };
-
+  
   return (
     <section className={styles.container}>
       <div className={styles.contact_form}>

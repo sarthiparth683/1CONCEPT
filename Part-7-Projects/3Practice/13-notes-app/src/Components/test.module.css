@@ -1,0 +1,16 @@
+.box1 {
+  /* background-color: lightcoral; */
+  border: 2px solid black;
+}
+input{
+    border: 2px solid black;
+
+}
+textarea{
+    border: 2px solid black;
+    margin:2px 0 -10px 5px;
+}
+button{
+    border: 2px solid;
+     margin:2px 0 -10px 5px;
+}
