@@ -3,28 +3,28 @@ A-1
 B-2 
 C-3 
 D-4
-E-5
-F-6 - fix six
-G-7 - meeting
-H-8 - height
-I-9 - i know u
+E-5 - Evening at 5 PM
+F-6 - Fix 6
+G-7 - G7-Meeting
+H-8 - H-eight
+I-9 - i know 
 J-10 - jio
 K-11 - kings 11
-L-12 - Lunch 12 noon
-M-13 - mi tera
-N-14 - 14 nov children's day
-O-15 
-P-16 - my mirror name
-Q-17 - ek sath q
-R-18 - right to vate at 18
-S-19 - 
-T-20 - t20
-U-21 - i know u since 21
-V-22 - 22 line
-W-23 - 
-X-24
-Y-25
-Z-26
+L-12 - Lunch at 12 noon
+M-13 - Mi tera
+N-14 - Nov 14th, children's day
+O-15 - Ordinary teen at 15
+P-16 - Prince is 16
+Q-17 - Queen is 17
+R-18 - right to vote at 18
+S-19 - Since 19th Century
+T-20 - T-20 Cricket
+U-21 - University graduation at 21
+V-22 - V for Victory (2 fingers × 2 = 22)
+W-23 - Work at 23
+X-24 - X-mas Eve is on the 24th
+Y-25 -
+Z-26 -
 
 ======================================
 Reverse
