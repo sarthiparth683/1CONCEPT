@@ -1,14 +1,14 @@
+// ===============================================================
 const arr = [10, 20, 30, 40, 50, 60];
-console.log(arr.slice(0))
-console.log(arr.slice(0, 3))
-console.log(arr.slice(-3))
-console.log(arr.slice(-1))
-
+console.log(arr.slice(0));
+console.log(arr.slice(2, 3));
+console.log(arr.slice(-3));
+console.log(arr.slice(-1));
 // ================================================================
 // windows + .(period) = emoji
 // Traversing means - accessing each element in array
 {
-  const mixedArray = [100, true, "tapaScript", {}];
+  const mixedArray = [100, true, "japaScript", {}];
   const salad = ["🍅", "🍄", "🥦", "🥒", "🌽", "🥕", "🥑"];
   console.log(salad.slice(0, 4));
 

@@ -1,3 +1,4 @@
+// Allows you to store unique values of any type,
 // ======================================================================
 const mySet = new Set();
 

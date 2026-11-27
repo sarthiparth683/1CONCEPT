@@ -15,5 +15,7 @@
     "editor.lightbulb.enabled": "off",
     "git.decorations.enabled": false,
     "editor.minimap.enabled": true,
-    "workbench.browser.openLocalhostLinks": false
+    "workbench.browser.openLocalhostLinks": false,
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "files.autoSave": "afterDelay"
 }

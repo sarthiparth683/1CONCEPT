@@ -1,5 +1,4 @@
 //================================================================================
-// Construct Single Node
 class Node {
   constructor(data, next = null) {
     this.data = data;
@@ -7,14 +6,12 @@ class Node {
   }
 }
 
-// Create/Get/Remove Nodes From Linked List
 class LinkedList {
   constructor() {
     this.head = null;
     this.size = 0;
   }
 
-  // Insert first node
   insertFirst(data) {
     this.head = new Node(data, this.head);
     this.size++;
@@ -41,13 +38,10 @@ class LinkedList {
     this.size++;
   }
 
-  // Insert at index
   insertAt(data, index) {
-    //  If index is out of range
     if (index > 0 && index > this.size) {
       return;
     }
-
     // If first index
     if (index === 0) {
       this.insertFirst(data);
@@ -79,8 +73,8 @@ class LinkedList {
     let count = 0;
 
     while (current) {
-      if (count == index) {
-        console.log(current.data);
+      if (count === index) {
+        return current.data;
       }
       count++;
       current = current.next;
@@ -132,30 +126,22 @@ class LinkedList {
   }
 }
 
-const ll = new LinkedList();
+const lkdList = new LinkedList();
 
-ll.insertFirst(100);
-ll.insertFirst(200);
-ll.insertFirst(300);
-ll.insertLast(400);
-ll.insertAt(500, 3);
-
-// ll.clearList();
-// ll.getAt(2);
-
-ll.printListData();
+lkdList.insertFirst(100);
+lkdList.insertFirst(200);
+lkdList.insertFirst(300);
+lkdList.insertLast(400);
+// lkdList.insertAt(500, 3);
+console.log(lkdList);
+console.log(lkdList.getAt(3));
+lkdList.printListData();
+// lkdList.clearList();
 //==========================================================
 //==========================================================
 // Linked List in Javascript
 
-class Node {
-  constructor(data) {
-    this.data = data;
-    this.next = null;
-  }
-}
-
-class LinkedList {
+class LinkedList2 {
   constructor() {
     this.head = null;
   }
@@ -265,7 +251,7 @@ class LinkedList {
   }
 }
 
-const linkedlist = new LinkedList();
+const linkedlist = new LinkedList2();
 
 linkedlist.addFirst(5);
 linkedlist.addFirst(3);
